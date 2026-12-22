@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<!--
+  Campus Connect – Campus Events and Society Portal
+  Page 1: Home Page
+  Assigned to: Salafa
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Campus Connect brings campus events, student societies and announcements together in one place.">
+  <title>Home | Campus Connect</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b3122e'/%3E%3Ctext x='32' y='42' font-size='26' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3ECC%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="logo" href="index.html" aria-label="Campus Connect home">
+        <span class="brand-mark" aria-hidden="true">CC</span>
+        <span>Campus Connect<small>Events &amp; Society Portal</small></span>
+      </a>
+      <span class="user-chip" hidden></span>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span><span class="visually-hidden">Menu</span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="events-dashboard.html">Events</a></li>
+          <li><a href="societies.html">Societies</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="announcements.html">Announcements</a></li>
+          <li><a href="my-dashboard.html">My Dashboard</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a class="nav-cta" href="login.html">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow" id="welcome-name">Welcome to Campus Connect</span>
+          <h1>Every campus event and society, in one place.</h1>
+          <p class="lead">Stop chasing notice boards and group chats. Find what is happening on campus, explore student societies and register in a few clicks.</p>
+          <div class="btn-row">
+            <a class="btn btn-light" href="events-dashboard.html">Explore Events</a>
+            <a class="btn btn-ghost-light" href="societies.html">Browse Societies</a>
+            <a class="btn btn-ghost-light" href="about.html">Learn More</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-labelledby="next-up-title">
+          <h3 id="next-up-title">Happening next</h3>
+          <ul id="next-up"></ul>
+        </aside>
+      </div>
+    </section>
+
+    <div class="container mt-1">
+      <p class="alert info mb-0" id="latest-ann" style="margin-top:1rem">Loading latest announcement…</p>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid grid-3">
+          <div class="stat brand"><div class="label">Upcoming events</div><div class="value" id="stat-events">0</div><div class="hint">Workshops, sports, culture &amp; careers</div></div>
+          <div class="stat accent"><div class="label">Active societies</div><div class="value" id="stat-societies">0</div><div class="hint">Across 6 interest areas</div></div>
+          <div class="stat success"><div class="label">Society members</div><div class="value" id="stat-members">0</div><div class="hint">Students already involved</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">Don't miss out</span><h2 class="mb-0">Featured events</h2></div>
+          <a class="btn btn-secondary" href="upcoming-events.html">See all events →</a>
+        </div>
+        <div class="grid grid-3" id="featured-events"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">Find your people</span><h2 class="mb-0">Popular societies</h2></div>
+          <a class="btn btn-secondary" href="societies.html">All societies →</a>
+        </div>
+        <div class="grid grid-4" id="featured-societies"></div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Quick links</span><h2 class="mb-0">Get started</h2></div></div>
+        <div class="grid grid-4">
+          <a class="card card-link feature" href="register.html"><div class="icon" aria-hidden="true">📝</div><h3>Create a profile</h3><p class="small text-muted mb-0">Register once and your details pre-fill every form.</p></a>
+          <a class="card card-link feature" href="event-registration.html"><div class="icon" aria-hidden="true">🎟️</div><h3>Register for an event</h3><p class="small text-muted mb-0">Reserve a seat and get a reference number.</p></a>
+          <a class="card card-link feature" href="join-society.html"><div class="icon" aria-hidden="true">🤝</div><h3>Join a society</h3><p class="small text-muted mb-0">Apply to clubs that match your interests.</p></a>
+          <a class="card card-link feature" href="announcements.html"><div class="icon" aria-hidden="true">📢</div><h3>Read announcements</h3><p class="small text-muted mb-0">Academic, event and society notices.</p></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-band">
+          <div><h2>Have a question?</h2><p>Check the FAQ or send the activities team a message.</p></div>
+          <div class="btn-row mt-0"><a class="btn btn-light" href="faq.html">Read FAQ</a><a class="btn btn-ghost-light" href="contact.html">Contact Us</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html"><span class="brand-mark" aria-hidden="true">CC</span><span>Campus Connect</span></a>
+          <p>One place for campus events, student societies and announcements.</p>
+          <p class="small">Front-end demonstration: forms save to this browser only. No server, database or real accounts.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="events-dashboard.html">Events Dashboard</a></li>
+            <li><a href="upcoming-events.html">Upcoming Events</a></li>
+            <li><a href="societies.html">Societies Directory</a></li>
+            <li><a href="gallery.html">Activities &amp; Gallery</a></li>
+            <li><a href="announcements.html">Announcements</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Students</h4>
+          <ul>
+            <li><a href="login.html">Student Login</a></li>
+            <li><a href="register.html">Student Registration</a></li>
+            <li><a href="my-dashboard.html">My Registrations</a></li>
+            <li><a href="event-registration.html">Register for an Event</a></li>
+            <li><a href="join-society.html">Join a Society</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Help</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="admin.html">Admin Dashboard (demo)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="footer-year">2026</span> Campus Connect · ICT Lab Project, BS Computer Science, IoBM</span>
+        <span>Built with HTML, CSS &amp; JavaScript</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/pages/home.js"></script>
+</body>
+</html>
