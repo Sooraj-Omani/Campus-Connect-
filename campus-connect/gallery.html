@@ -1,0 +1,121 @@
+c:\Users\Sufhan\Desktop\Campus-Connect-\README.md c:\Users\Sufhan\Desktop\Campus-Connect-\upcoming-events.html c:\Users\Sufhan\Desktop\Campus-Connect-\campus-connect c:\Users\Sufhan\Desktop\Campus-Connect-\.gitignore c:\Users\Sufhan\Desktop\Campus-Connect-\event-details.html c:\Users\Sufhan\Desktop\Campus-Connect-\event-registration.html c:\Users\Sufhan\Desktop\Campus-Connect-\events-dashboard.html<!DOCTYPE html>
+<!--
+  Campus Connect – Campus Events and Society Portal
+  Page 12: Student Activities and Gallery Page
+  Assigned to: Sufhan Shahid
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Highlights of student activities on campus.">
+  <title>Activities & Gallery | Campus Connect</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b3122e'/%3E%3Ctext x='32' y='42' font-size='26' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3ECC%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="logo" href="index.html" aria-label="Campus Connect home">
+        <span class="brand-mark" aria-hidden="true">CC</span>
+        <span>Campus Connect<small>Events &amp; Society Portal</small></span>
+      </a>
+      <span class="user-chip" hidden></span>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span><span class="visually-hidden">Menu</span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="events-dashboard.html">Events</a></li>
+          <li><a href="societies.html">Societies</a></li>
+          <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+          <li><a href="announcements.html">Announcements</a></li>
+          <li><a href="my-dashboard.html">My Dashboard</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a class="nav-cta" href="login.html">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › Gallery</nav>
+        <h1>Student Activities &amp; Gallery</h1>
+        <p>Highlights from events, competitions and community work across campus.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="grid grid-3 mb-2">
+          <div class="card feature"><div class="icon" aria-hidden="true">🏆</div><h3>Competitions</h3><p class="small text-muted mb-0">Hackathons, debates, pitch contests and inter-university sports.</p></div>
+          <div class="card feature"><div class="icon" aria-hidden="true">🎨</div><h3>Arts &amp; culture</h3><p class="small text-muted mb-0">Theatre, music, photography walks and the annual Cultural Night.</p></div>
+          <div class="card feature"><div class="icon" aria-hidden="true">🤝</div><h3>Community service</h3><p class="small text-muted mb-0">Blood drives, weekend tutoring and welfare campaigns.</p></div>
+        </div>
+        <p class="text-muted">Societies currently run <strong id="activity-count">0</strong> regular activities. Click any photo to enlarge it; use the arrow keys to move between photos.</p>
+        <div class="chips" id="gallery-chips" aria-label="Filter gallery"></div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+        <p class="small text-muted mt-1">Images are illustrated placeholders created for this project. Replace the files in <code>images/gallery/</code> with real campus photos (credit the photographer in the caption).</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html"><span class="brand-mark" aria-hidden="true">CC</span><span>Campus Connect</span></a>
+          <p>One place for campus events, student societies and announcements.</p>
+          <p class="small">Front-end demonstration: forms save to this browser only. No server, database or real accounts.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="events-dashboard.html">Events Dashboard</a></li>
+            <li><a href="upcoming-events.html">Upcoming Events</a></li>
+            <li><a href="societies.html">Societies Directory</a></li>
+            <li><a href="gallery.html">Activities &amp; Gallery</a></li>
+            <li><a href="announcements.html">Announcements</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Students</h4>
+          <ul>
+            <li><a href="login.html">Student Login</a></li>
+            <li><a href="register.html">Student Registration</a></li>
+            <li><a href="my-dashboard.html">My Registrations</a></li>
+            <li><a href="event-registration.html">Register for an Event</a></li>
+            <li><a href="join-society.html">Join a Society</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Help</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="admin.html">Admin Dashboard (demo)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="footer-year">2026</span> Campus Connect · ICT Lab Project, BS Computer Science, IoBM</span>
+        <span>Built with HTML, CSS &amp; JavaScript</span>
+      </div>
+    </div>
+  </footer>
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lb-btn lb-close" type="button" aria-label="Close">×</button>
+    <button class="lb-btn lb-prev" type="button" aria-label="Previous image">‹</button>
+    <div class="lightbox-inner"><img id="lb-img" src="" alt=""><p id="lb-caption"></p></div>
+    <button class="lb-btn lb-next" type="button" aria-label="Next image">›</button>
+  </div>
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/pages/gallery.js"></script>
+</body>
+</html>
