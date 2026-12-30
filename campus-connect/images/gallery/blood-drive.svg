@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Blood Drive (illustration)">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8f4f2"/><stop offset="1" stop-color="#ffffff"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#g)"/>
+<circle cx="660" cy="110" r="150" fill="#fff" opacity=".07"/><circle cx="120" cy="60" r="90" fill="#fff" opacity=".06"/>
+<rect y="430" width="800" height="170" fill="#d7ebe8"/>
+<path d="M400 110 C400 110 300 240 300 300 A100 100 0 0 0 500 300 C500 240 400 110 400 110Z" fill="#b3122e"/><rect x="385" y="250" width="30" height="90" fill="#fff"/><rect x="355" y="280" width="90" height="30" fill="#fff"/><g fill="#00796b" transform="translate(96,540) scale(0.81)"><circle cx="0" cy="-92" r="17"/><path d="M-26 0 Q-28 -66 0 -70 Q28 -66 26 0 Z"/></g><g fill="#00796b" transform="translate(224,540) scale(0.78)"><circle cx="0" cy="-92" r="17"/><path d="M-26 0 Q-28 -66 0 -70 Q28 -66 26 0 Z"/></g><g fill="#00796b" transform="translate(341,540) scale(0.86)"><circle cx="0" cy="-92" r="17"/><path d="M-26 0 Q-28 -66 0 -70 Q28 -66 26 0 Z"/></g><g fill="#00796b" transform="translate(449,540) scale(0.90)"><circle cx="0" cy="-92" r="17"/><path d="M-26 0 Q-28 -66 0 -70 Q28 -66 26 0 Z"/></g><g fill="#00796b" transform="translate(569,540) scale(0.88)"><circle cx="0" cy="-92" r="17"/><path d="M-26 0 Q-28 -66 0 -70 Q28 -66 26 0 Z"/></g><g fill="#00796b" transform="translate(690,540) scale(0.79)"><circle cx="0" cy="-92" r="17"/><path d="M-26 0 Q-28 -66 0 -70 Q28 -66 26 0 Z"/></g>
+<rect x="24" y="24" rx="8" width="132" height="30" fill="#000" opacity=".28"/>
+<text x="90" y="44" font-family="Segoe UI,Arial,sans-serif" font-size="14" fill="#fff" text-anchor="middle">Illustration</text>
+</svg>

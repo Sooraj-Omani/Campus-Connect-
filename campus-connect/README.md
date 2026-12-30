@@ -1,24 +1,24 @@
-# Campus Connect: Sooraj Omani
+# Campus Connect: Sufhan Shahid
 
-Module: Information and Administration
+Module: Societies and Student Activities
 
 ## My pages
 | # | Page | HTML file | JavaScript file |
 |---|------|-----------|-----------------|
-| 13 | Announcements Page | announcements.html | js/pages/announcements.js |
-| 14 | Student Dashboard / My Registrations Page | my-dashboard.html | js/pages/my-dashboard.js |
-| 15 | Contact Us Page | contact.html | js/pages/contact.js |
-| 16 | Admin Dashboard Page | admin.html | js/pages/admin.js |
+| 9 | Societies Directory Page | societies.html | js/pages/societies.js |
+| 10 | Society Details Page | society-details.html | js/pages/society-details.js |
+| 11 | Join a Society Page | join-society.html | js/pages/join-society.js |
+| 12 | Student Activities and Gallery Page | gallery.html | js/pages/gallery.js |
 
 ## Shared files (do not edit alone)
 These files are used by all 18 pages. They are included here so your pages open on their own. Agree any change with the group first.
 - `css/style.css`: styles for the whole site
 - `js/data.js`: sample events, societies, announcements and gallery data
 - `js/common.js`: navigation, form validation, browser storage and card templates
-
+- `images/gallery/`: gallery placeholder images
 
 ## How to open
-Double-click `announcements.html`.
+Double-click `societies.html`.
 
 The header and footer link to all 18 pages. Links to pages owned by other members will not open from this folder. They work in the full project.
 
